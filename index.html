@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player Design - Easy Tutorials</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></head>
+<body>
+    <div class="container">
+      <div class="music-player">
+        <nav>
+            <div class="circle">
+               <i class="fa-solid fa-chevron-left"></i>
+            </div>
+            <div class="circle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+        <img src="468-thumbnail.png" class="song-img">
+        <h1>Despacito</h1>
+        <p>Luis Fonsi Ft. Puerto Rican</p>
+        <audio controls id="song">
+          <source src="yendry_y_letano_-_Yendry_y_letano_-_Dueño_de_De_La_Movie.mp3" type="audio/mpeg">
+        </audio>
+        <input type="range" value='0' id="progress">
+        <div class="controls">
+          <div><i class="fa-solid fa-backward"></i></div>
+          <div onclick="playPause()"><i class="fa-solid fa-play" id="ctrlcon"></i></div>
+          <div><i class="fa-solid fa-forward"></i></div>
+        </div>
+      </div> 
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
